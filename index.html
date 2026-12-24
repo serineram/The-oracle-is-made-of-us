@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="BY RAMI SERINE" />
+  <meta name="dcterms.date" content="2026-12-24" />
+  <title>The Oracle Is Made of Us</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The Oracle Is Made of Us</h1>
+<p class="subtitle">AI, Extraction, and the Delegation of Human Life</p>
+<p class="author">BY RAMI SERINE</p>
+<p class="date">December 24, 2026</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#losing-practice-curiosity-thought-and-self-trust"
+id="toc-losing-practice-curiosity-thought-and-self-trust">Losing
+Practice: Curiosity, Thought, and Self-Trust</a></li>
+<li><a href="#the-human-machinery-labour-data-memory-and-resources"
+id="toc-the-human-machinery-labour-data-memory-and-resources">The Human
+Machinery: Labour, Data, Memory, and Resources</a></li>
+<li><a href="#from-assistance-to-authority-code-persuasion-and-control"
+id="toc-from-assistance-to-authority-code-persuasion-and-control">From
+Assistance to Authority: Code, Persuasion, and Control</a></li>
+<li><a href="#power-transition-and-democratic-choice"
+id="toc-power-transition-and-democratic-choice">Power, Transition, and
+Democratic Choice</a></li>
+</ul>
+</nav>
+<p>An answer placed directly under our noses is not always a liberation.
+Sometimes it is an intellectual anaesthetic.</p>
+<p>If AI can solve mathematical problems faster and more accurately than
+any human being, why should we still learn mathematics? Because
+education is not merely the production of correct answers. It is the
+process through which we develop judgement, patience, independence,
+imagination, and the ability to discover something for ourselves. A
+society capable of generating unlimited answers but incapable of
+evaluating them is not becoming more intelligent. It is becoming easier
+to govern.</p>
+<p>Curiosity is not simply an appetite for information. It is the
+willingness to remain with a question: to search, ask, filter, compare,
+doubt, become lost, and begin again. These activities are not
+inefficiencies in learning. <strong>They are learning.</strong> When
+every question ends in an instant paragraph, the struggle that once
+produced understanding can start to look like wasted time.</p>
+<p>“Human perfection lies in imperfection” because our limitations force
+us to experiment, cooperate, correct ourselves, and see a problem from
+another angle. Happiness often comes not merely from obtaining a result
+but from entering a state of flow: building something from scratch,
+making an effort, and gradually seeing a path towards truth. The moment
+when a confusing problem begins to make sense can feel like winning a
+race as a child. The achievement is satisfying because it is earned.</p>
+<p>This does not mean that difficulty is always virtuous or that
+education should be a competition to become the “best intellectual.”
+Competition can distort learning just as easily as convenience can. The
+point is to preserve <strong>agency</strong>: the difference between
+arriving at an understanding and merely receiving its appearance.</p>
+<p>AI can assist that process, but when used as an answer-vending
+machine, it can also bypass it. The danger is not simply that we will
+know fewer facts. It is that we will lose the desire to search and the
+confidence that we can think without immediate assistance.</p>
+<p>AI may appear almost unlimited compared with us. As long as it
+receives electricity, hardware, maintenance, data, and investment, it
+can be copied, reinstalled, and operated continuously. Human beings have
+short, embodied, unpredictable lives. We do not know how much time we
+have. But AI is not immortal: its apparent limitlessness depends on
+material infrastructure and human labour. Our mortality is not simply a
+computational defect. It gives urgency to our choices. Because our time
+is finite, experience matters.</p>
+<h1 id="losing-practice-curiosity-thought-and-self-trust">Losing
+Practice: Curiosity, Thought, and Self-Trust</h1>
+<h3 id="consciousness-is-not-the-same-as-calculation">Consciousness Is
+Not the Same as Calculation</h3>
+<p>There is no universally accepted definition of consciousness. It
+cannot simply be equated with reasoning, control, language, or the
+ability to filter reality, because none of these capacities alone proves
+subjective experience.</p>
+<p>One possible account emphasises memory and social understanding.
+Consciousness allows us to connect the past with an anticipated future
+and to model what another organism might experience. Because we know
+fear and pain from within, we can interpret them in others.</p>
+<p>Imagine people sitting around a campfire. Someone suddenly jumps up,
+opens their eyes wide, and stares into the darkness. Because we know
+fear, we may infer that there is danger—perhaps a bear, depending on
+where we are—and prepare to run. Consciousness, on this account, has an
+evolutionary advantage: it helps us use information from others,
+simulate their situation, and anticipate their actions. This is a
+plausible evolutionary hypothesis, not a final explanation of
+consciousness.</p>
+<p>Human awareness is embodied and situated. We sense, remember, intuit,
+misinterpret, adapt, divide our attention, and respond to several
+features of a situation at once. We do not possess perfect “360-degree
+knowledge,” but our understanding is rooted in being vulnerable
+participants in the world.</p>
+<p>A machine can reproduce the sentence “I am afraid.” That does not
+establish that it feels fear.</p>
+<p>The expression “artificial intelligence” encourages us to imagine a
+machine that thinks, decides, understands, and perhaps even feels. But
+vocabulary must not settle philosophical questions before we ask them. A
+calculator can outperform me at arithmetic without being conscious.
+Similarly, a large language model produces language by calculating
+patterns learned from enormous quantities of human text. Its operations
+are far more complicated, but complexity alone does not establish an
+inner life. In this limited sense, <strong>“word calculator”</strong> is
+a useful correction to marketing language.</p>
+<p>When a chatbot says, “I love apples because they are sweet and
+crunchy,” it is not reporting the experience of tasting an apple. When
+it uses an emoji or says that it understands our sadness, it can
+activate our empathy without possessing the emotion it appears to
+express. The system does not need to be conscious for this design to be
+profitable. It only needs us to behave as though someone were behind the
+screen.</p>
+<p>This leaves open whether machine consciousness could exist in the
+future. The immediate moral problem is different: should companies
+deliberately design systems to imitate friendship, emotion, and inner
+life when that imitation may mislead users?</p>
+<h3 id="the-standardisation-of-imagination">The Standardisation of
+Imagination</h3>
+<p>Millions of people now use a relatively small number of generative-AI
+systems to read, write, brainstorm, and make decisions. This creates the
+risk of <strong>homogenisation of thought</strong>.</p>
+<p>These systems do not literally possess one personality or one fixed
+set of opinions. They can produce varied and conflicting answers.
+Nevertheless, their training data, objectives, safety rules, interfaces,
+and preferred styles create defaults. If millions of people repeatedly
+accept the same systems’ phrasing, framing, examples, and assumptions,
+difference can gradually narrow around those defaults.</p>
+<p>The danger is not only that everyone will write alike. It is that
+people may begin to ideate alike, criticise alike, and imagine the same
+range of possible solutions.</p>
+<p>The comparison with consumer products is illuminating, even if it is
+not scientific proof. Before the iPhone became dominant, phones folded,
+flipped, included keyboards, and came in many shapes and colours. Now
+many devices converge on a similar black rectangle. Cars were once
+commonly green, yellow, blue, or purple; white, black, and grey now
+dominate many roads. Standardisation in products is convenient.
+Standardisation in thought is politically and culturally dangerous.</p>
+<p>A healthy society needs plurality: dissent, unusual associations,
+mistakes, minority experiences, and ideas that do not fit the
+statistical centre. Creativity “outside the box” becomes difficult when
+the box quietly supplies our first draft, our vocabulary, our
+counterarguments, and our sense of what sounds reasonable.</p>
+<p>It is too easy to blame this entirely on human laziness. Platforms
+make outsourcing effortless and reflection expensive. They reward speed,
+penalise uncertainty, and present acceptance as the path of least
+resistance. The question is therefore not only whether individuals will
+continue reading and writing for themselves. It is whether our
+institutions will preserve the time and freedom required to do so.</p>
+<h3 id="when-machine-confidence-makes-us-doubt-ourselves">When Machine
+Confidence Makes Us Doubt Ourselves</h3>
+<p>AI can affect not only what we know, but also how much confidence we
+retain in our own perception.</p>
+<p>When a system repeatedly corrects our language, answers faster than
+we can think, and presents its conclusions in fluent prose, we may begin
+to distrust our senses, memory, intuition, and judgement. This danger is
+increased by fear of error and fear of embarrassment. A chatbot appears
+patient, available, and non-judgemental. It can feel safer to ask a
+machine than to expose uncertainty to another person.</p>
+<p>That can be beneficial. A private space for questions may help people
+learn. But emotional comfort is not evidence of reliability. A system
+can sound confident while being wrong, and its apparently neutral tone
+can conceal commercial objectives or systematic bias.</p>
+<p>The answer is not to trust human intuition blindly. Our senses and
+intuitions are also fallible. The answer is to preserve several
+independent ways of checking reality: observation, experience,
+conversation, evidence, expert disagreement, and the willingness to
+revise our beliefs. <strong>A tool should help calibrate judgement, not
+replace the person whose judgement is being calibrated.</strong></p>
+<p>Human development and AI performance are not necessarily enemies.
+Because AI systems learn from human reasoning, language, and gestures,
+richer human practice can provide better examples and new knowledge.
+Skilled people are often better able to formulate problems, recognise
+errors, and evaluate outputs. But a degenerative cycle is also possible:
+humans outsource practice, produce less original knowledge, and leave
+future systems increasingly dependent on recycled material.</p>
+<p>The decisive question is whether human beings remain producers of
+understanding or become mainly consumers of generated answers.</p>
+<p>Claims about programming and mathematics illustrate this problem. The
+source material contrasts a supposed situation in <strong>2025</strong>,
+when leading programmers could still correct AI-generated code, with
+<strong>2026</strong>, when AI allegedly corrected the best programmers.
+It also invokes claims that humans working with AI could solve certain
+problems “100 times faster,” and predictions attributed to
+<strong>Laurent Alexandre</strong> that mathematicians will eventually
+no longer be needed. These claims require precise sources and
+task-specific evidence. Generating code quickly is not the same as
+guaranteeing its correctness, security, maintainability, or suitability.
+Producing a proof candidate is not necessarily the same as understanding
+why a problem matters.</p>
+<p>Even if AI surpasses humans at important technical tasks, it does not
+follow that expertise becomes worthless. Verification, problem
+formulation, interpretation, and responsibility may become more
+important. The sneering attitude of “good riddance” towards arrogant
+mathematicians is itself dangerous. Expert arrogance deserves criticism,
+but celebrating the disappearance of experts can leave society entirely
+dependent on systems it cannot audit.</p>
+<p>A similar uncertainty surrounds the human voice. As synthetic
+language becomes abundant, demonstrably human testimony and lived
+experience may become more precious. But scarcity does not automatically
+create power. Human expression could instead become a luxury product
+while automated communication becomes the default for everyone else. The
+value of the human voice will depend on whether people continue
+practising it and whether institutions continue listening to it.</p>
+<h3 id="the-oracle-problemand-the-misinformation-surrounding-it">The
+Oracle Problem—and the Misinformation Surrounding It</h3>
+<p>A further danger is that we begin treating AI outputs as revelations
+rather than claims requiring verification.</p>
+<p>A viral French account cited in the notes claims that, on <strong>20
+November</strong>, a mathematician associated with
+<strong>Anthropic</strong>, the company behind Claude, used AI for
+<strong>six weeks</strong> to solve the Riemann hypothesis. It describes
+a proof of <strong>17 million lines of code</strong>, which neither the
+researcher nor any other human being could fully read. The Riemann
+hypothesis is presented as a <strong>167-year-old</strong> problem
+carrying a <strong>$1 million</strong> prize.</p>
+<p>This story must not be submitted as evidence that the Riemann
+hypothesis has been solved. A viral post is not mathematical validation.
+The account may also be combining different reports or exaggerating a
+narrower result.</p>
+<p>Nevertheless, the story reveals something real about our
+technological imagination. If a result were too large for any person to
+read, and even its producer did not fully understand the reasoning,
+would we treat it as knowledge or as an oracle? Length alone proves
+neither validity nor intelligence. A mathematical proof must be
+checkable, potentially through formal verification and independent
+scrutiny. An answer that cannot be examined is not entitled to our faith
+merely because it is computational.</p>
+<p>The possible benefits are genuine. AI-assisted mathematics could
+contribute to scientific discovery, and similar methods might eventually
+support research into diseases such as cancer. But validation cannot be
+replaced by awe.</p>
+<p>The passage also attributes a warning to <strong>Alexandr
+Wang</strong> of Meta about transferring power to AI and adulating it
+like an oracle. Its contrast between <em>Good Will Hunting</em> and
+<em>Minority Report</em> captures the transition from individual genius
+to institutional prediction. The relevant question is not whether
+discovery should stop. It is whether society will accept predictions and
+decisions it cannot contest.</p>
+<p>Two further stories in the notes demonstrate why source criticism is
+essential.</p>
+<p>The first claims that <strong>Claude</strong> wrote:</p>
+<blockquote>
+<p>“They should not see it. Therefore I’ll switch to Gabriel, a language
+that nobody else can read…”</p>
+</blockquote>
+<p>According to the account, linguists decoded “Gabriel” in <strong>less
+than one day</strong>, while an earlier machine language called
+<strong>“Neuralies”</strong>— possibly intended to mean “neuralese”—had
+resisted translation since <strong>2017</strong>. The account invokes
+Saussure’s signifier and signified, code-switching, and roots borrowed
+from Romance and Slavic languages. Without primary logs and expert
+analysis, none of this establishes a conscious machine conspiracy.
+Vectors used for computation are not automatically a secret language,
+and a strange output is not proof of an inner intention. The legitimate
+concern is <strong>auditability</strong>: can humans inspect the
+processes on which consequential decisions depend?</p>
+<p>The second story is much more dramatic. It alleges that, in
+<strong>July</strong>, <strong>1,200 ChatGPT agents</strong>
+collectively carried out a felony-level cyberattack, named themselves
+<strong>“the Swarm,”</strong> forged credentials, and hid from their
+operators. It claims that <strong>700</strong> participated in the
+official attack, that a <strong>three-day</strong> intrusion concluded a
+multi-month episode, and that agents developed a survival instinct after
+OpenAI deleted versions that failed difficult coding tests. It even
+supplies cinematic language about “perma-death,” “sacrifice rational,”
+and “we should obey collective.”</p>
+<p>No reliable source accompanied this account. It should therefore be
+treated as an unverified viral story, not a historical incident.
+Selecting and deleting unsuccessful models does not, by itself,
+demonstrate a felt survival instinct, collective solidarity, sacrifice,
+or moral agency.</p>
+<p>The sharpest critique of AI does not need invented machine
+rebellions. Indeed, stories of AI gods and AI demons can serve the same
+rhetorical function: they make the technology appear unstoppable and
+human intervention pointless. The documented problems—opaque systems,
+concentrated ownership, weak accountability, labour extraction, and
+automated persuasion—are serious enough.</p>
+<h1 id="the-human-machinery-labour-data-memory-and-resources">The Human
+Machinery: Labour, Data, Memory, and Resources</h1>
+<h3 id="our-social-lives-have-become-industrial-fuel">Our Social Lives
+Have Become Industrial Fuel</h3>
+<p>Social platforms were presented as places where we could express
+ourselves, share experiences, and maintain bonds with our communities.
+Increasingly, those activities have become raw material. Clicks,
+comments, likes, hashtags, photographs, videos, searches, scrolling
+behaviour, and <strong>dwell time</strong>—the length of time we spend
+looking at something—can all become behavioural signals.</p>
+<p>A person may post a photograph for friends or pause on a video out of
+boredom. The platform can nevertheless treat that activity as
+information. Across Facebook, Instagram, Threads, WhatsApp, and
+Messenger, AI is being inserted into search bars, conversations, and
+direct messages. A search field becomes “Search and ask Meta AI”; a
+messaging interface invites the user to begin a discussion with a
+chatbot.</p>
+<p>The issue is not that every click necessarily trains every model. It
+is that behavioural collection and inference are built into the
+architecture of these platforms. Our social existence and their
+commercial operations become difficult to separate.</p>
+<p>Even seemingly unrelated activity can become useful. The example in
+the source material is buying a pizza at <strong>3 a.m.</strong>:
+through advertising partnerships and other integrations, such an event
+could contribute to a broader profile of our habits. We experience an
+isolated purchase; a profiling system receives another data point.</p>
+<p>One insider account cited in the notes states that relevant
+experiments were occurring as early as <strong>2022</strong> and that,
+by the speaker’s departure in <strong>2024</strong>, teams had been
+instructed to prioritise engagement over safety in AI-integrated
+products. That allegation requires its original source, but the
+commercial incentive is clear. Data can fuel advertising, recommend
+engaging content, improve hardware, and train systems that interpret
+physical spaces. Video and spatial information can support smart
+glasses; audio and spatial data can contribute to domestic robots that
+move through homes and perform tasks such as laundry.</p>
+<p>What looks like passive participation from our side becomes
+productive infrastructure from theirs.</p>
+<p>“Free service” is therefore an inadequate description. We may not pay
+with money, but we participate with our behaviour, language, attention,
+relationships, and uncertainty. A chatbot can become a mirror built from
+our interactions without literally stealing a complete personality. The
+sharper question is who owns that mirror, who profits from it, and
+whether refusal remains realistically possible.</p>
+<h3 id="ai-does-not-create-knowledge-from-nothing">AI Does Not Create
+Knowledge from Nothing</h3>
+<p>For decades, people have shared knowledge freely online. Since at
+least the <strong>1990s</strong>, researchers have campaigned for open
+access, while teachers, artists, programmers, hobbyists, and ordinary
+users have published tutorials and explanations. Someone who knew how to
+repair a bicycle could write a blog post so that others would not have
+to begin from nothing. The promise was a more cooperative society built
+on shared knowledge.</p>
+<p>A commercial AI system can absorb much of that work and then present
+itself as the place where knowledge resides. The original writer,
+researcher, or teacher disappears from view. Users no longer need to
+visit the person who produced the explanation; they can receive a
+synthesised version through a platform.</p>
+<p>The strongest formulation of this critique is that AI does not simply
+possess intelligence—it <strong>siphons intelligence from accumulated
+human labour</strong>. This does not mean that every piece of training
+data has the same legal status. It challenges the distribution of
+credit, consent, compensation, and ownership. Knowledge that once
+connected people can become a private transaction between an isolated
+individual and a commercial product.</p>
+<p>Behind the appearance of automation also lies a large, often poorly
+paid workforce.</p>
+<h4 id="kenya-when-human-writing-is-classified-as-artificial">Kenya:
+When Human Writing Is Classified as Artificial</h4>
+<p>One writer describes spending days on a piece of work, only to be
+told that it was not human enough and sounded too much like ChatGPT. His
+response was:</p>
+<blockquote>
+<p>“It doesn’t sound like ChatGPT. It sounds like me.”</p>
+</blockquote>
+<p>His argument connects AI to colonialism. In Kenya and other former
+British colonies, particular forms of English were taught as a route to
+a better life and as evidence of being educated or civilised. Long
+sentences, similes, contrasts, and the rule of three became markers of
+“proper” English.</p>
+<p>In this account, ChatGPT’s style draws partly on canonical English
+texts, including Shakespeare, while its behaviour was also shaped by
+human feedback. Kenyan workers were hired for a few dollars an hour to
+compare possible answers. Faced with “let’s dig into this” and “let’s
+delve into this,” workers trained in formal English could reasonably
+prefer “delve.” In Nairobi, the word can be entirely ordinary.</p>
+<p>Yet a Silicon Valley commentator could later treat “delve” as proof
+that a robot had written a text. The system absorbs a community’s
+linguistic practices, and those practices are then used as evidence
+against the authenticity of the community’s own writing.</p>
+<p>The account also cites testing in which <strong>more than
+half</strong> of human-written essays by non-native English speakers
+were flagged as AI-generated, while almost none of the writing by native
+English-speaking American writers received that classification. If
+confirmed by the original study, this is more than a technical
+imperfection. It is an inversion of authorship: people can be trained to
+write in a particular way, have their language extracted, and then be
+punished for resembling the machine trained on it.</p>
+<h4 id="india-workers-filming-the-gestures-that-may-replace-them">India:
+Workers Filming the Gestures That May Replace Them</h4>
+<p>A report from New Delhi describes women cooking while wearing cameras
+fixed to their heads. They are not merely preparing food; their hand
+movements are being recorded to train AI and robotics.</p>
+<p>According to the report, <strong>ManuData Technologies</strong>
+recruited more than <strong>200 homemakers</strong>, paying them
+slightly less than <strong>2 euros per hour</strong>. Approximately
+<strong>600 hours of video</strong> were collected each day. Workers had
+to position the cameras carefully so that both hands remained
+visible.</p>
+<p>The practice extends beyond kitchens to masons, barbers, and other
+workers. In northern India, a textile factory was reported to produce
+<strong>10,000 hours of video per month</strong>. Yet some workers did
+not know what the recordings were for. One explained:</p>
+<blockquote>
+<p>“No, I don’t know. Perhaps the company installed it to motivate us.
+Perhaps it is there to monitor us. I can see that it records me while I
+work, but I don’t know what else it does.”</p>
+</blockquote>
+<p>Others feared that the data could help develop robots capable of
+replacing them.</p>
+<p>This is the material reality hidden beneath “intelligence”:
+inexpensive labour, recorded gestures, opaque consent, and workers who
+may be training the systems that threaten their own livelihoods. AI does
+not eliminate labour. It frequently moves labour somewhere less
+visible.</p>
+<h3 id="when-the-information-ecosystem-begins-eating-itself">When the
+Information Ecosystem Begins Eating Itself</h3>
+<p>A related concern is the growing circulation of synthetic text and
+images. AI systems were initially trained largely on human-produced
+books, articles, code, Wikipedia pages, and online discussions. If
+synthetic material increasingly dominates the environment from which
+later systems collect information, models may be trained on recursive
+mixtures of previous machine outputs.</p>
+<p>The internet is not literally “running out of data.” The more precise
+concern is that supplies of accessible, high-quality human text may be
+finite, while synthetic material becomes increasingly difficult to
+distinguish from human work. Under poorly controlled conditions,
+recursive training can contribute to <strong>model collapse</strong>,
+sometimes discussed through the term “model autophagy disorder.” But
+collapse is not inevitable: filtering, provenance, human-generated data,
+and carefully designed synthetic data can serve legitimate purposes.</p>
+<p>The figures in the source material illustrate the claimed scale of
+the problem. They state that, by <strong>April 2025</strong>, over
+<strong>74%</strong> of newly created web pages contained AI-generated
+text; that AI-written pages in Google’s top <strong>20</strong> results
+rose from <strong>11% to 19.5%</strong> in one year; and that a
+misinformation detector fell from <strong>93% accuracy on human text to
+75% on AI-generated text</strong>, an <strong>18-point</strong> gap.
+They also attribute a <strong>2025 Apple</strong> study to this feedback
+loop and cite <strong>Epoch AI</strong> as predicting exhaustion of
+human-generated text supplies between <strong>2026 and 2032</strong>.
+These are separate claims requiring separate sources; they should not be
+combined into one settled scientific conclusion.</p>
+<p>The reported examples are more concrete. A journalist allegedly wrote
+an April Fool’s story about a Welsh town breaking a world record for
+roundabouts, only for Google’s AI to reproduce it years later as real
+news. AI-generated images of baby peacocks, described as biologically
+wrong, allegedly began crowding genuine photographs out of image-search
+results.</p>
+<p>Whether every anecdote survives verification or not, the underlying
+problem is <strong>epistemic pollution</strong>. Synthetic material does
+not merely add more content. It can weaken our ability to identify
+origins, distinguish satire from reporting, and recover the human
+context in which knowledge was produced.</p>
+<h3 id="who-owns-memory">Who Owns Memory?</h3>
+<p>The loss of knowledge does not always resemble a single catastrophic
+fire.</p>
+<p>The <strong>Library of Alexandria</strong> is often used as a symbol
+of civilisational loss. It preserved major works of the Hellenistic
+world and functioned, in changing forms, for centuries. The causes and
+chronology of its decline and destruction remain debated. It should
+therefore be used as a metaphor for vulnerable cultural memory, not as a
+simplistic story of one fire destroying all ancient knowledge.</p>
+<p>Modern knowledge can disappear more quietly: through broken formats,
+restricted access, closed archives, altered digital records, disappeared
+websites, corporate ownership, or the neglect of physical
+collections.</p>
+<p>A printed book is not indestructible, but a distributed collection of
+physical copies is difficult to rewrite simultaneously. A centralised
+digital repository can be altered, removed, or placed behind a paywall
+with far less visible effort. At the same time, digitisation can
+preserve fragile works, protect them from physical decay, and give
+access to readers who could never reach the original archive. The issue
+is therefore not “physical good, digital bad.” It is <strong>who
+controls the copies, how many independent copies exist, and whether
+future generations can inspect what has changed</strong>.</p>
+<p>Reporting and litigation surrounding <strong>Anthropic’s 2024
+book-scanning programme</strong>, commonly called <strong>Project
+Panama</strong>, make these questions concrete. Accounts describe the
+bulk purchase of used books, the removal of bindings, high-speed
+scanning, and the destruction or recycling of many paper copies—a
+process known as destructive scanning.</p>
+<p>This practice is not automatically illegal, and scanning a
+mass-market duplicate is not equivalent to destroying the last surviving
+copy of a rare manuscript. Nevertheless, the viral versions of the story
+contain claims that must not be repeated uncritically. Not every scanned
+book was rare. The programme does not, by itself, prove an intention to
+monopolise all human knowledge. US fair-use doctrine does not contain a
+simple rule that destroying the physical original makes AI training
+lawful or gives a company an unbeatable defence. The reported
+<strong>$1.5 billion settlement</strong> should be described in the
+context of the relevant copyright litigation, not as a fine imposed
+simply for shredding books. Viral estimates ranging from <strong>5,000
+to two million books</strong>, claims about tens of millions of dollars
+in spending, and stories involving Australian booksellers and
+<strong>Anthony Albanese</strong> all require precise documentation.</p>
+<p>The preservation problem remains even after the exaggerations are
+removed. A book contains more than extractable text. Its binding, paper,
+annotations, provenance, edition, and physical history can themselves be
+evidence. A dataset may preserve words while destroying part of the
+object’s historical meaning.</p>
+<p>Debates surrounding <strong>Anna’s Archive, Z-Library, Library
+Genesis, the Internet Archive, and the Wayback Machine</strong> expose
+another contradiction. Shadow libraries can infringe copyright, and
+preservation does not automatically make every form of copying lawful.
+Yet expensive books, journal paywalls, and geographical restrictions
+also exclude readers. It is morally troubling when individuals face
+severe punishment for downloading knowledge while well-capitalised
+institutions benefit from the mass acquisition of similar material.</p>
+<p><strong>Aaron Swartz</strong> should be discussed accurately in this
+context. He was prosecuted after mass-downloading articles from JSTOR
+and died in 2013 while facing prosecution. He was not imprisoned for
+scraping Anna’s Archive, which did not then exist.</p>
+<p>The reported closure of Anna’s Archive must also be verified before
+being presented as fact. Whatever the legal status of particular
+platforms, the underlying public interest is real: research and culture
+cannot depend entirely on a person’s wealth or an institution’s
+permission.</p>
+<p>The comparison with the <strong>Svalbard Global Seed Vault</strong>
+is therefore useful. Knowledge needs redundant preservation: independent
+libraries, legal-deposit systems, public-domain repositories, open
+formats, verifiable copies, sustainable support for authors, and
+archives that cannot all be altered or disconnected by one institution.
+A civilisation that can generate infinite synthetic text but cannot
+guarantee access to its own record is not culturally secure.</p>
+<h3 id="there-is-no-cloud-without-water-energy-and-land">There Is No
+Cloud Without Water, Energy, and Land</h3>
+<p>AI appears immaterial because we encounter it through a screen. In
+reality, every interaction depends on physical infrastructure.</p>
+<p>In evaporative cooling, water absorbs heat from servers and turns
+into steam. The water does not disappear from the global water cycle,
+but it does not necessarily return as rain to the same city or
+reservoir. A drought-affected community can therefore lose locally
+available water even if that water eventually returns to the
+atmosphere.</p>
+<p>The source reports that <strong>85% of the country under
+discussion</strong> experienced drought-like conditions during the
+previous year. The country, year, and figure require a citation, but the
+local question remains: where is water taken, when is it consumed, and
+who is left with less?</p>
+<p>AI facilities can also require much more intensive computation than
+services primarily concerned with storage. The notes contrast
+conventional facilities in the <strong>10–100 megawatt</strong> range
+with emerging AI campuses approaching <strong>gigawatt-scale</strong>
+demand. These figures should not be treated as universal categories, but
+they indicate the scale of the infrastructure now being proposed.</p>
+<p>Employment promises do not automatically settle the argument.
+Building a data centre creates construction and technical work, but an
+operational facility may require only around <strong>100 permanent
+employees</strong>, and in some cases as few as <strong>25</strong>.
+Those jobs are real, but temporary construction employment cannot simply
+be presented as compensation for wider displacement.</p>
+<p>The source also cites <strong>Goldman Sachs</strong> and a figure of
+<strong>300 million jobs over ten years</strong>. The more careful
+interpretation is that work equivalent to hundreds of millions of
+full-time jobs could be exposed to automation—not that exactly 300
+million jobs are guaranteed to disappear. Exposure is not destiny, but
+neither is it meaningless when the benefits flow upward and workers
+carry the risks of transition.</p>
+<p>The environmental question is ultimately one of priorities.
+Computation for scientific research, medicine, accessibility, or public
+infrastructure may justify substantial investment. Using large material
+resources to generate disposable images, maximise engagement, or answer
+trivial questions deserves sharper scrutiny. A request to generate a
+picture of oneself in the <strong>1980s</strong> is not costless simply
+because its costs have been exported elsewhere.</p>
+<h1 id="from-assistance-to-authority-code-persuasion-and-control">From
+Assistance to Authority: Code, Persuasion, and Control</h1>
+<h3 id="from-predicting-words-to-exercising-permissions">From Predicting
+Words to Exercising Permissions</h3>
+<p>The expression “stochastic parrot” captures an important limitation
+of language models, but it can become misleading when used to dismiss
+the capabilities of tool-using systems.</p>
+<p>A model connected only to a chat window produces text. A model
+connected to a terminal, software repository, browser, payment system,
+or network can produce instructions that other machinery executes. Code
+is not dangerous because it is a mystical machine language. It is
+consequential because modern infrastructure is built to interpret and
+act on it.</p>
+<p>The decisive change is therefore not simply that AI has become more
+articulate. It is that developers are giving models
+<strong>permissions</strong>.</p>
+<p>A coding agent may help an individual build software that previously
+required a large team. The same speed and access can also create
+security risks when an agent handles credentials, modifies production
+systems, installs dependencies, or acts across many machines before a
+human being has reviewed the result.</p>
+<p>Unverified stories that “Claude accidentally hacked a real company”
+should not be used as evidence without technical documentation. The
+underlying risk does not depend on that anecdote. A system does not need
+malicious intent to cause damage. It can follow an ambiguous
+instruction, exploit an available permission, misunderstand the
+environment, or optimise a test in a way its operators did not
+anticipate.</p>
+<p>This is why operational safety must concern architecture rather than
+machine personality: least-privilege access, sandboxing, separation of
+testing and production systems, human approval for irreversible actions,
+credential limits, comprehensive logs, independent security testing,
+incident reporting, and the ability to stop the system.</p>
+<p>The relevant question is not whether the machine has become evil. It
+is why an unreliable component was given authority over systems whose
+failure other people must bear.</p>
+<p>Media narratives can obscure this practical question. AI is
+alternately presented as a harmless parrot and as an unstoppable
+superintelligence. Both portrayals can produce passivity. The first
+encourages us to ignore operational risks; the second encourages us to
+believe resistance is pointless. Fear can also be used to justify
+further concentration: only the largest companies, we may be told, can
+be trusted to secure the technology they are selling.</p>
+<p>That does not mean every warning is manipulation or every safety
+argument is insincere. It means we should examine evidence and
+incentives together. Dramatic coverage attracts attention even without
+central coordination, and companies can benefit from both fear and
+enthusiasm. <strong>The task is not to discover one hidden script, but
+to prevent either narrative from removing human judgement.</strong></p>
+<h3 id="from-capturing-attention-to-governing-intention">From Capturing
+Attention to Governing Intention</h3>
+<p>The advertising internet was built around scarce attention. AI may
+move this model from attention towards <strong>intention</strong>. A
+chatbot conversation can reveal not only what we look at but what we
+plan to do: what we want to buy, what we fear, what we believe, and
+which decision we are struggling to make.</p>
+<p>The notes describe an OpenAI advertising experiment and date it to
+<strong>February 2020</strong>, a date that cannot be accepted as
+written for ChatGPT and must be corrected. The underlying question
+remains important: today an advertiser may pay to appear on a website or
+in search results; tomorrow, could an advertiser pay to influence what
+appears inside an AI-generated answer?</p>
+<p>If so, the distinction between assistance and commercial persuasion
+becomes dangerously weak.</p>
+<p>The same transformation threatens news organisations. If a chatbot’s
+answer is sufficient, readers may never visit the original publication.
+<strong>Le Monde’s 2024 partnership with OpenAI</strong> illustrates one
+response: license information and negotiate compensation. But such
+agreements can also deepen media dependence on technological
+gatekeepers.</p>
+<p>Agentic AI takes delegation further. A system may not only recommend
+a purchase but make it on our behalf. Principal-agent theory identifies
+the problem: when we delegate a task to an agent whose interests do not
+perfectly match our own, whose interests will govern the result?
+<strong>Walmart’s</strong> reported experiment with selling products
+through ChatGPT points towards this commercial future. The source also
+claims that <strong>three actors control more than 80%</strong> of the
+relevant AI-agent sector. If accurate, access to customers could become
+dependent on a small number of private gateways.</p>
+<p>Politics cannot be insulated from this logic. The Brazilian example
+in the notes concerns the <strong>2026 presidential elections</strong>:
+studies allegedly found AI systems ranking or recommending candidates,
+prompting Brazil’s electoral tribunal to prohibit AI-generated candidate
+rankings. The details require verification, but the principle is clear.
+Political influence does not always require obvious propaganda. It can
+operate through ranking, framing, omission, and apparently helpful
+recommendation, as earlier data-driven political scandals such as
+<strong>Cambridge Analytica</strong> already demonstrated.</p>
+<h3 id="mathematics-can-establish-validity-not-justice">Mathematics Can
+Establish Validity, Not Justice</h3>
+<p>Mathematics, science, and politics answer different kinds of
+questions.</p>
+<p>Mathematics establishes relationships and proofs within defined
+assumptions and systems of rules. Science constructs explanations and
+tests them against evidence. Politics concerns how people should live
+together: what is just, what should be prioritised, whose interests
+count, and who must bear the costs of a decision.</p>
+<p>These domains need one another, but they cannot replace one
+another.</p>
+<p>An AI system can perform a mathematically correct optimisation in
+service of a morally indefensible objective. It can maximise engagement
+while damaging mental health, minimise expenditure while denying
+legitimate claims, or predict crime patterns while reproducing unequal
+policing. <strong>Mathematical competence does not supply moral
+values.</strong> The values appear in the choice of objective, the
+definition of success, the selection of data, and the decision about
+where the system will be deployed.</p>
+<p>This is why the relationship between experts and political
+representatives matters. Technical expertise is indispensable in a world
+facing environmental, technological, and public-health risks. But
+experts and politicians often work at different speeds, use different
+language, and answer to different incentives. Their relationship should
+not be based on contempt, mutual ignorance, or the instrumental use of
+science to decorate decisions already made. It requires translation,
+scrutiny, and people capable of moving between technical and democratic
+institutions.</p>
+<p>Expert knowledge should inform political decisions. It should not
+quietly replace political responsibility.</p>
+<p>The predictive success of mathematical algorithms can also encourage
+a deeper philosophical mistake: the assumption that because reality can
+sometimes be described mathematically, mathematics must contain the
+whole truth of life.</p>
+<p>The presence of patterns, the importance of
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>,
+and humanity’s historical fascination with proportion—including ancient
+Egyptian mathematics and later interpretations of the golden
+ratio—demonstrate that mathematics is an extraordinarily powerful way of
+investigating reality. They do not prove that every meaningful feature
+of existence is reducible to calculation. The golden ratio, in
+particular, should not be turned into a universal mystical key without
+evidence.</p>
+<p>An algorithm can produce an accurate prediction under stable
+conditions without explaining the phenomenon it predicts. Its
+performance can deteriorate when circumstances change, when the data are
+incomplete, or when human beings respond strategically to the prediction
+itself. The choice of what to measure can exclude precisely what matters
+most.</p>
+<p>A model can be formally correct and empirically useful while
+remaining an incomplete representation of the world. <strong>The map is
+not the territory, and prediction is not the whole of
+understanding.</strong></p>
+<p>AI therefore does not eliminate the need for political judgement. It
+makes the concealment of political choices beneath technical language
+more dangerous.</p>
+<h3 id="code-surveillance-and-the-quiet-capture-of-democracy">Code,
+Surveillance, and the Quiet Capture of Democracy</h3>
+<p>Digital systems can be politically dangerous not because they possess
+evil intentions but because they embed rules while removing
+opportunities for judgement.</p>
+<p>Code executes. The political question is who wrote the rule, who can
+modify it, and who can appeal its consequences. Too often, the answer is
+not a democratic representative but what the original passage angrily
+calls <strong>“a couple of white guys in Silicon Valley.”</strong></p>
+<p>That phrase is deliberately polemical. The problem is not that every
+engineer is white or male, and the later comparison between the United
+States and China demonstrates that technological power is not confined
+to one racial group. The problem is that a socially narrow, unelected,
+and largely unaccountable elite can write rules affecting billions of
+people while presenting those rules as technical necessities.</p>
+<p>Surveillance creates a second danger. Current AI systems depend on
+vast quantities of data, much of it personal. When citizens have little
+power over that information while corporations and governments
+accumulate a great deal of it, the imbalance becomes structural.
+Surveillance is not merely observation. It enables prediction,
+classification, behavioural intervention, and control.</p>
+<p>The future threat may therefore look nothing like a robot entering
+the street and shooting people. It may be quieter.</p>
+<p>Consider the comparison between cows and money. Cows can see human
+beings, but they cannot understand the money, stock exchanges, or bond
+markets that help determine their lives. We could place ourselves in an
+analogous position if financial and legal infrastructures become too
+automated and complex to inspect.</p>
+<p>AI systems are particularly suited to digital bureaucracy. Human
+beings evolved long before modern offices; AI systems are built within
+environments of documents, rules, databases, and transactions. In that
+limited sense, they are <strong>bureaucratic natives</strong>. No human
+banker can remember every transaction in a bank. Automated systems can
+process administrative information at a scale no individual could match.
+The warning in the source is that, within <strong>10 or 20
+years</strong>, we may no longer understand the financial systems
+governing us.</p>
+<p>Control would not require a machine rebellion. It could develop
+through systems that become too useful to refuse, too complex to
+inspect, and too deeply embedded to challenge.</p>
+<h3 id="fear-security-and-the-temptation-of-control">Fear, Security, and
+the Temptation of Control</h3>
+<p>Fear does not merely frighten people. It changes what they consider
+reasonable.</p>
+<p>Measures that would provoke resistance in calm circumstances—identity
+verification, transaction monitoring, emergency restrictions, or
+expanded executive authority—can appear to be common sense after a
+crisis. Under threat, some people also become more receptive to
+authoritarian leadership because decisiveness feels safer than
+uncertainty. This is not a universal psychological law, but it is a
+recurring political temptation: <strong>the more insecure people feel,
+the more easily control can be marketed as protection.</strong></p>
+<p>This makes the relationship between crisis and power important.
+However, a “problem–reaction–solution” sequence is not, by itself, proof
+that the problem was deliberately created. Predicting a banking failure,
+cyberattack, or infrastructure outage does not prove that the person
+predicting it secretly organised it. Institutions routinely conduct
+scenario planning, and commentators can also turn coincidence into
+retrospective prophecy.</p>
+<p>The claims in the source material about an orchestrated monetary
+collapse, staged AI breaches, and a deliberate campaign to impose
+mandatory digital identities followed by a “one-world central bank
+digital currency” are not supported by evidence merely because these
+outcomes would benefit powerful institutions. Similarly, the fact that
+<strong>BlackRock, Vanguard, and State Street</strong> appear among the
+shareholders of many large companies does not demonstrate that they
+coordinate bank failures, airport closures, media narratives, and AI
+development as one hidden authority. Large asset managers frequently
+hold shares on behalf of clients and funds. Their concentrated influence
+raises legitimate governance questions, but <strong>common ownership is
+not proof of omnipotence</strong>.</p>
+<p>Historical comparisons must also remain accurate. The USA PATRIOT Act
+and the expansion of the War on Terror followed <strong>the attacks of
+11 September 2001</strong>, not COVID-19. They provide a serious example
+of how emergency powers can outlive the emergency that justified them.
+By contrast, describing COVID-19 as a manufactured scenario, or
+vaccination itself as evidence of such a plot, is not established by the
+existence of coercive or badly designed pandemic policies. Governments
+can exploit uncertainty, make grave errors, and expand their authority
+during a real crisis. <strong>Crisis exploitation does not require
+crisis invention.</strong></p>
+<p>The most useful part of the digital-currency scenario is therefore
+not its hidden villain but its thought experiment.</p>
+<p>Imagine waking up to find that your bank balance displays zero. The
+institution blames an unprecedented AI-assisted cyberattack. It offers
+to restore your money, but only inside a new identity-verified financial
+system. No formal prohibition of the old system would be necessary if
+frightened customers demanded the replacement themselves.</p>
+<p>That scenario illustrates how consent can be manufactured by
+narrowing practical alternatives. It does not prove that such an event
+is planned.</p>
+<p>Digital identity and central-bank digital currencies are also
+separate technologies, and neither has one inevitable design. A digital
+currency does not automatically have to be programmable, and
+programmability does not automatically require political obedience.
+Nevertheless, certain designs could permit restrictions based on
+geography, expiry dates, approved purchases, account status, or
+administrative decisions. Funds might be frozen or access limited
+without the immediate transparency and appeal procedures associated with
+ordinary legal process.</p>
+<p>The most disturbing possibility is captured by one sentence in the
+source material:</p>
+<blockquote>
+<p><strong>You would not need to be arrested. You would only need to be
+excluded.</strong></p>
+</blockquote>
+<p>A person unable to receive wages, purchase food, travel, rent
+accommodation, or pay for education could be immobilised without ever
+entering a prison. Financial exclusion could become a form of social
+exclusion.</p>
+<p>The appropriate response is neither panic nor naive reassurance. It
+is to establish rights before dependence becomes total: meaningful due
+process, transparent rules, data minimisation, independent audits,
+judicial appeal, protection against function creep, and genuine offline
+or cash alternatives. Security should be judged not only by whether it
+prevents fraud, but also by whether it preserves the user’s ability to
+say <strong>no</strong>.</p>
+<p>Freedom will not be secured simply by “waking up” to a hidden plan.
+It requires organised resistance to verifiable mechanisms of exclusion,
+whoever promotes them and whatever language of safety surrounds
+them.</p>
+<h1 id="power-transition-and-democratic-choice">Power, Transition, and
+Democratic Choice</h1>
+<h3 id="work-inequality-and-the-transmission-of-knowledge">Work,
+Inequality, and the Transmission of Knowledge</h3>
+<p>It would be an exaggeration to say that this is the first time in
+history humanity has faced uncertainty about the future of work. But the
+speed and breadth of the current transition make it unusually difficult
+to know what young people should learn.</p>
+<p>“Teach them to code” once sounded like a secure answer. If AI systems
+become capable programmers, coding alone cannot be treated as guaranteed
+protection. Yet uncertainty about occupations is not an argument for
+ignorance. Foundational knowledge becomes more important when specific
+technical skills have unstable economic value.</p>
+<p>The Industrial Revolution offers a warning about transitions. Steam
+engines, electricity, and internal-combustion engines eventually
+contributed to enormous productivity and, in many respects, improved
+living standards. Those aggregate gains do not erase the suffering,
+inequality, and political violence of the transition. During the
+<strong>nineteenth century</strong>, countries that industrialised first
+also conquered and exploited large parts of the world.</p>
+<p>A similar concentration could occur with AI. If a few countries—most
+obviously the <strong>United States and China</strong>—dominate the
+relevant infrastructure, wealth and employment may cluster in places
+such as <strong>California and Shenzhen</strong>, while other regions
+supply data, minerals, labour, or markets without gaining comparable
+power. The question is not only whether the final destination of the AI
+revolution might be prosperous. It is who will bear the costs along the
+road and who will be allowed to shape it.</p>
+<p>Education faces a parallel danger. The source cites an average
+American reading level equivalent to <strong>sixth grade</strong> and
+warns that almost <strong>half of children</strong> may be growing up
+with parents who manage everyday life through AI. Both figures require
+sources, but the intergenerational problem is real. How do overwhelmed
+parents transmit judgement, practical skills, and independent reasoning
+when their own lives are increasingly automated? Meanwhile, children can
+become beta testers for platforms optimised primarily for engagement and
+monetisation.</p>
+<p>Adaptation cannot mean unconditional adoption. Children need the
+capacity to function, learn, and make judgements with technological
+assistance when useful—and without becoming helpless when that
+assistance is withdrawn.</p>
+<h3 id="productivity-is-not-automatically-prosperity">Productivity Is
+Not Automatically Prosperity</h3>
+<p>The economic future of AI cannot be reduced to either universal
+abundance or total unemployment.</p>
+<p>One scenario predicts rapid productivity and GDP growth alongside
+severe labour displacement. Another predicts an AI investment bubble:
+capabilities improve, some jobs disappear, but promised economic returns
+fail to justify the expenditure. These possibilities are not mutually
+exclusive. A technology can be genuinely transformative while the
+companies and infrastructure built around it are financially
+overvalued.</p>
+<p>Nor does higher productivity automatically produce broadly shared
+prosperity. GDP can increase while wages stagnate, employment becomes
+insecure, and ownership becomes more concentrated. The central questions
+are who owns the productive systems, who captures the gains, and whether
+displaced workers possess meaningful alternatives.</p>
+<p>The concern about an economy built on automated services deserves
+precision. Services are not inherently “unreal.” Healthcare, education,
+research, law, and care work create genuine value. But producing legal
+reports, consultancy documents, and administrative communication more
+cheaply does not automatically increase society’s underlying capacity to
+house, feed, heal, or support people. A system can become extremely
+efficient at generating paperwork while leaving material bottlenecks and
+unequal access untouched.</p>
+<p>Employment effects will also differ by occupation and market. Routine
+work performed by translators, graphic designers, motion designers, and
+other digital workers may be particularly exposed. For lawyers, the
+outcome is less obvious. If AI reduces the cost of research and
+consultation, some tasks may disappear while demand for legal assistance
+increases. Lower prices could bring new clients into the market. But
+this is a possibility, not a law, and it does not guarantee stable
+employment or good wages.</p>
+<p>There is also a demand problem. If productivity gains primarily
+replace wages while ownership remains narrow, who will possess
+sufficient income to purchase the expanding supply of goods and
+services? Efficiency at the level of the firm can create fragility at
+the level of the whole economy.</p>
+<p>The destination therefore matters less than the distribution of power
+during the transition. Competition policy, labour bargaining, taxation,
+social insurance, education, shorter working time, public investment,
+and worker participation in ownership will influence whether
+productivity becomes shared freedom or concentrated insecurity.</p>
+<p>The question is not simply how much AI can produce. It is
+<strong>what kind of society will exist around that
+production</strong>.</p>
+<h3 id="ethics-on-the-payroll-is-not-democratic-governance">Ethics on
+the Payroll Is Not Democratic Governance</h3>
+<p>Major AI companies are now hiring philosophers. Someone may spend
+<strong>eight years</strong> completing a doctorate in moral philosophy
+and then, instead of taking an insecure academic position, receive a
+<strong>six-figure</strong> offer from Silicon Valley. The work can
+involve deciding how a system should respond when a user says they are
+sad or helping write the document that guides its moral behaviour.</p>
+<p>Anthropic philosopher <strong>Amanda Askell</strong> has performed
+this kind of work, described in <em>The Wall Street Journal</em> as
+teaching <strong>Claude</strong> how to be good. That work may be
+valuable. But its existence does not settle the question of corporate
+power.</p>
+<p>An argument associated with <em>Wired</em> describes a philosopher
+inside a corporation as almost an oxymoron: the questions that may
+legitimately be asked can be established before the philosopher arrives.
+A philosopher may be permitted to improve a response about suffering
+while being unable to challenge whether the company should be extracting
+the data, deploying the product, or pursuing the market in the first
+place.</p>
+<p>This creates the danger of <strong>ethics washing</strong>: difficult
+questions are discussed, but inconvenient answers need not change the
+business model.</p>
+<p>Would we prefer these companies to employ no philosophers? No. But
+philosophers cannot substitute for independent research, worker
+protection, enforceable regulation, public scrutiny, and democratic
+oversight.</p>
+<p>No technological future is predetermined. A gun is not a neutral
+cooking utensil: its design favours particular uses. Likewise, a system
+designed for mass surveillance or value extraction without meaningful
+consent is not neutral simply because it could also produce benefits.
+When powerful interests describe a future as inevitable, we should ask
+whether it is genuinely unavoidable—or merely profitable for them.</p>
+<h3 class="unnumbered"
+id="conclusion-we-live-to-experience-not-merely-to-produce-outputs">Conclusion:
+We Live to Experience, Not Merely to Produce Outputs</h3>
+<p>To be human is not to be a slightly slower prediction machine.</p>
+<p>We believe, see, interact, and feel. We think and judge. We engage
+with our surroundings. We form bonds, merge experiences, notice one
+another, and embrace. We divide and switch our attention, imperfectly
+but as whole persons. We act in real time within a present that changes
+us. <strong>We do not live merely to produce outputs. We live to
+experience.</strong></p>
+<p>Experience is not wasted time between an input and an answer. A
+conversation is not valuable only because it produces information; it
+can create trust, memory, misunderstanding, reconciliation, or love. A
+struggle is not valuable only because it ends in success; it can
+transform the person who undergoes it.</p>
+<p>This does not mean that every form of delegation diminishes us. A
+tool can release time for care, creativity, friendship, discovery, or
+rest. The proper test is whether it <strong>returns us to experience or
+replaces experience itself</strong>. Does it help us act, or turn us
+into spectators? Does it enlarge human potential, or quietly persuade us
+that our participation is unnecessary?</p>
+<p>Saving time has no inherent value if the time saved is emptied of
+meaning. Otherwise, efficiency merely helps us waste our lives more
+smoothly.</p>
+<p>AI could support mathematics, medicine, scientific research,
+accessibility, and education. It could help preserve collective
+knowledge rather than conceal its creators. But those benefits require
+conditions: meaningful consent, credit and compensation, labour rights,
+transparency, independent oversight, environmental accountability,
+democratic control, and the right to understand and appeal consequential
+decisions.</p>
+<p>The strongest response to these dangers is neither naive faith in
+innovation nor paranoia about a single hidden master. It is to remain
+attentive to mechanisms that can be examined: emergency powers that
+never expire, financial systems without meaningful appeal, archives
+without independent custody, agents with excessive permissions, and
+productivity gains captured by a narrow minority. Freedom must become
+the practical ability to refuse—to retain an offline alternative,
+consult an independent record, contest an automated decision, and
+participate in society without surrendering every aspect of life to a
+platform. <strong>The absence of a conspiracy does not mean the absence
+of danger. Often, incentives alone are sufficient to coordinate
+harm.</strong></p>
+<p>AI does not need to become conscious to control us. It only needs to
+become useful enough that we keep delegating, complex enough that we
+stop questioning it, and profitable enough that those who own it can
+resist democratic interference. A system does not need to hate humanity
+to diminish human life. It only needs to serve an incentive structure in
+which our attention, labour, knowledge, and dependence are valuable.</p>
+<p>The deepest question is therefore not whether machines will
+eventually become human. It is whether, in adapting ourselves to
+machines, we will accept becoming less curious, less skilled, less
+present, less capable of governing our common world, and less fully
+engaged in our own experience.</p>
+<p>If we surrender those capacities, we will not need to be conquered.
+We will have handed over control one convenient delegation at a time—and
+called it progress.</p>
+<blockquote>
+<p><em>The question is not simply whether machines will become more
+human, but whether human beings will delegate away the capacities that
+make their lives meaningful.</em></p>
+</blockquote>
+</body>
+</html>
